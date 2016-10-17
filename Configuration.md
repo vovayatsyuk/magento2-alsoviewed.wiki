@@ -1,4 +1,4 @@
-Module configuration is located at 
+Module configuration is located at
 "Stores > Configuration > Catalog > Also Viewed Products" page.
 
 ### Contents
@@ -8,11 +8,11 @@ Module configuration is located at
 
 ## Product Page Tabs Integration
 
-This section allows you to enable and configure module output in standard 
-Magento tabs. If your theme uses standard tabs - go ahead and use this section. 
+This section allows you to enable and configure module output in standard
+Magento tabs. If your theme uses standard tabs - go ahead and use this section.
 Otherwise - follow your theme manual on how to add custom widget to theme tabs.
 
-> In case if your theme does not have tabs, you can use [widgets page]() to add 
+> In case if your theme does not have tabs, you can use [widgets page]() to add
 > "Also Viewed Products" widget to the product page.
 
 ![Product Page Tabs Integration Options](images/configuration/product-page-tabs-integration.png)
@@ -29,8 +29,8 @@ Block css classes               | You can add/remove additional classes to match
 
 ## Log Settings
 
-This section allows you to tune up module log behavior. You can modify "Crawlers" 
-regex string to match specific crawlers or add specific IP-addresses to exclude 
+This section allows you to tune up module log behavior. You can modify "Crawlers"
+regex string to match specific crawlers or add specific IP-addresses to exclude
 your developers and support ip-addresses.
 
 ![Log Settings Options](images/configuration/log-settings.png)
