@@ -19,10 +19,10 @@ Otherwise - follow your theme manual on how to add custom widget to theme tabs.
 
 Option                          | Description
 :-------------------------------|:------------------------------
-Show block at Product Page tabs | Add block to product page tabs
-Tab Title                       | Use as short value as possible
+Show block at Product Page tabs | Enable/Disable block in product page tabs
+Tab Title                       | Tab title string. Use as short value as possible
 Block Title                     | Title above product list inside tab
-Offer Recommendations for       | You can add additional recommendation sources, to recommend product for "Recently Viewed Products" or "Shopping Cart Items"
+Offer Recommendations for       | You can add additional recommendation sources, to recommend product for "Recently Viewed Products", "Shopping Cart Items" or other
 Products Count                  | Set the value, that will match your theme preferences
 Listing mode                    | You can choose between "Grid" and "List" modes
 Block css classes               | You can add/remove additional classes to match your theme requirements
@@ -31,7 +31,7 @@ Block css classes               | You can add/remove additional classes to match
 
 This section allows you to tune up module log behavior. You can modify "Crawlers" 
 regex string to match specific crawlers or add specific IP-addresses to exclude 
-your developer/service ip-addresses.
+your developers and support ip-addresses.
 
 ![Log Settings Options](images/configuration/log-settings.png)
 
@@ -40,4 +40,4 @@ Option                          | Description
 Ignore crawlers                 | Set "Yes" to ignore some crawlers
 Crawlers user agent regex       | Add additional annoying crawler names
 Ignore specific ip addresses    | Set "Yes" to ignore some addresses
-Ip addresses (comma separated)  | Add developer/service/support ip-addresses
+Ip addresses (comma separated)  | Add ip-addresses that should not be used to create product relations
