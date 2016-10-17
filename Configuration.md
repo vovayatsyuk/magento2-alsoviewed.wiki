@@ -14,7 +14,7 @@ custom widget to theme tabs.
 In case if your theme does not have tabs, you can use [widgets page]() to add "Also Viewed Products" 
 widget to the product page.
 
-![]()
+![Product Page Tabs Integration Options](/images/configuration/product-page-tabs-integration.png)
 
 Option | Description
 :------|:-----------
@@ -31,7 +31,7 @@ Block css classes | You can add/remove additional classes to match your theme re
 This section allows you to tune up module log behavior. You can modify "Crawlers" regex string to match
 specific crawlers or add specific IP-addresses to exclude your developer/service ip-addresses.
 
-![]()
+![Log Settings Options](/images/configuration/log-settings.png)
 
 Option | Description
 :------|:-----------
