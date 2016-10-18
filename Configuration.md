@@ -12,8 +12,8 @@ This section allows you to enable and configure module output in standard
 Magento tabs. If your theme uses standard tabs - go ahead and use this section.
 Otherwise - follow your theme manual on how to add custom widget to theme tabs.
 
-> In case if your theme does not have tabs, you can use [widgets page]() to add
-> "Also Viewed Products" widget to the product page.
+> In case if your theme does not have tabs, you can use [widget](widget) to add
+> "Also Viewed Products" to the product page.
 
 ![Product Page Tabs Integration Options](images/configuration/product-page-tabs-integration.png)
 
