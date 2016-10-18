@@ -26,9 +26,13 @@ scenarios:
 
  3. Fill form values as shown on the screenshots below:
 
-    **Storefront properies tab (Don't forget to add layout update, as shown below):**
+    **Storefront properies tab:**
 
     ![Widget storefront properies](images/widget/product-page-sidebar/storefront-properties.png)
+
+    **Layout updates:**
+
+    ![Widget layout updates](images/widget/product-page-sidebar/layout-updates.png)
 
     **Widget options tab (Choose listing mode between "list" and "grid"):**
 
