@@ -40,3 +40,12 @@ position. Additionally you have an ability to synchronize the same values
 for the "inversed" relation.
 
 [![Also Viewed Relation Page](images/backend-interfaces/relation-page.png)](images/backend-interfaces/large/relation-page.png)
+
+**Weight** - is a popularity of particlular relation. The higher the weight of
+relation - the higher its reliability.
+
+**Position** - is used for manual relations sort order, without manipulation
+with "weight" attribute.
+
+**Inversed Relation** - is a "mirrored" relation (Eg. "A to B" and "B to A").
+In most cases you'd like to have the same values for both relations.
