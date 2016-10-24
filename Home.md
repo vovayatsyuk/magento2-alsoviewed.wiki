@@ -1,1 +1,38 @@
-Welcome to the magento2-alsoviewed wiki!
+Welcome!
+
+Also Viewed Products - is a product suggestion module, powered by your visitors
+activity.
+
+Moreover, it can not just recommend products alternatives for
+**currently viewed product**, but it can build suggestions on your recent
+activities too:
+
+ -  Recently viewed products
+ -  Recently compared products
+ -  Product from shopping cart
+
+### Contents
+
+ 1. Installation
+ 2. [Configuration](Configuration)
+ 3. [Backend Interfaces](Backend-Interfaces)
+ 4. [Widget](Widget)
+ 5. FAQ
+
+### Screenshots
+
+[![Product page tabs][luma_product_page_tabs]][luma_product_page_tabs_large]       | [![Product page sidebar][luma_product_page_sidebar]][luma_product_page_sidebar_large]  |
+-----------------------------------------------------------------------------------|-----------------------------------------------------------------------
+Also Viewed Product [at magento tabs](Configuration)                               | Also Viewed Products [widget](Widget) at product page sidebar
+ |
+[![Product page tabs][argento_product_page_tabs]][argento_product_page_tabs_large] | [![Category page][argento_category_page]][argento_category_page_large]
+Also Viewed Products [widget](Widget) with EasyTabs module                         | Also Viewed Products [widget](Widget) at category page
+
+[luma_product_page_sidebar]:        images/frontend/luma-product-page-sidebar.png
+[luma_product_page_sidebar_large]:  images/frontend/large/luma-product-page-sidebar.png
+[luma_product_page_tabs]:           images/frontend/luma-product-page-tabs.png
+[luma_product_page_tabs_large]:     images/frontend/large/luma-product-page-tabs.png
+[argento_product_page_tabs]:        images/frontend/argento-product-page-tabs.png
+[argento_product_page_tabs_large]:  images/frontend/large/argento-product-page-tabs.png
+[argento_category_page]:            images/frontend/argento-category-page.png
+[argento_category_page_large]:      images/frontend/large/argento-category-page.png
