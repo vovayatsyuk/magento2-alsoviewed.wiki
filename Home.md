@@ -28,11 +28,11 @@ Also Viewed Product [at magento tabs](Configuration)                            
 [![Product page tabs][argento_product_page_tabs]][argento_product_page_tabs_large] | [![Category page][argento_category_page]][argento_category_page_large]
 Also Viewed Products [widget](Widget) with EasyTabs module                         | Also Viewed Products [widget](Widget) at category page
 
-[luma_product_page_sidebar]:        images/frontend/luma-product-page-sidebar.png
-[luma_product_page_sidebar_large]:  images/frontend/large/luma-product-page-sidebar.png
-[luma_product_page_tabs]:           images/frontend/luma-product-page-tabs.png
+[luma_product_page_tabs]:           wiki/images/frontend/luma-product-page-tabs.png
 [luma_product_page_tabs_large]:     images/frontend/large/luma-product-page-tabs.png
-[argento_product_page_tabs]:        images/frontend/argento-product-page-tabs.png
+[luma_product_page_sidebar]:        wiki/images/frontend/luma-product-page-sidebar.png
+[luma_product_page_sidebar_large]:  images/frontend/large/luma-product-page-sidebar.png
+[argento_product_page_tabs]:        wiki/images/frontend/argento-product-page-tabs.png
 [argento_product_page_tabs_large]:  images/frontend/large/argento-product-page-tabs.png
-[argento_category_page]:            images/frontend/argento-category-page.png
+[argento_category_page]:            wiki/images/frontend/argento-category-page.png
 [argento_category_page_large]:      images/frontend/large/argento-category-page.png
