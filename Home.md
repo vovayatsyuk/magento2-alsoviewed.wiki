@@ -13,7 +13,7 @@ activities too:
 
 ### Contents
 
- 1. Installation
+ 1. [Installation](Installation)
  2. [Configuration](Configuration)
  3. [Backend Interfaces](Backend-Interfaces)
  4. [Widget](Widget)
