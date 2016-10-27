@@ -11,6 +11,12 @@ activities too:
  -  Recently compared products
  -  Product from shopping cart
 
+### How it works?
+
+Every time the client is looking at some product, module update relations
+between this and other recently viewed products. Day after day relations count
+are grows and they become more accurate.
+
 ### Contents
 
  1. [Installation](Installation)
